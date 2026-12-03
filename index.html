@@ -1,64 +1,559 @@
----
----
 <!DOCTYPE html>
-<html dir="ltr" lang="en">
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }}</title>
-	<meta name="keywords" content="{{ site.keywords }}">
-	<meta name="description" content="{{ site.description }}">
-  <link rel="stylesheet" href="combo.css">
-  <link href='http://fonts.googleapis.com/css?family=Raleway:400,300,700' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-  {% if site.favicon %}<link rel="shortcut icon" href="{{ site.favicon }}" type="image/x-icon">{% endif %}
-	{% if site.touch_icon %}<link rel="apple-touch-icon" href="{{ site.touch_icon }}">{% endif %}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OKSENS 欧尚电子 · 电感式编码器｜不惧冲击振动的高精度角度传感器</title>
+<meta name="description" content="OKSENS 欧尚电子专注电感式（感应式）编码器：采用 PCB 印刷线圈的非接触测量技术，无轴承、无易碎码盘，最小厚度 7mm，分辨率 9–22 位，适用于国防、航空航天、工业机器人与机床。">
+<meta name="keywords" content="电感式编码器,感应式编码器,绝对值编码器,中空轴编码器,旋转变压器,位置传感器">
+<meta name="theme-color" content="#0a0c10">
+<link rel="canonical" href="https://www.oksens.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.oksens.com/">
+<link rel="alternate" hreflang="en" href="https://www.oksens.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.oksens.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OKSENS 欧尚电子">
+<meta property="og:title" content="OKSENS · 电感式编码器专家">
+<meta property="og:description" content="不惧冲击振动的高精度角度传感器。最小厚度 7mm，分辨率 9–22 位，全国产化。">
+<meta property="og:image" content="https://www.oksens.com/assets/img/og.png">
+<meta property="og:url" content="https://www.oksens.com/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/img/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/img/icon-512.png" sizes="512x512">
+<link rel="icon" href="assets/img/icon-180.png" sizes="180x180">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" as="image" href="assets/img/hero-encoder.webp">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <div id="main">
 
-    <nav><ul>
-      {% for node in site.posts reversed %}
-        {% capture id %}{{ node.id | remove:'/' | downcase }}{% endcapture %}
-        <li class="p-{{id}}"><a href="#{{id}}">{{node.title}}</a></li>
-      {% endfor %}
-    </ul></nav>
+<a class="skip" href="#main">跳到主要内容</a>
 
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="OKSENS 首页">
+      <img src="assets/img/logo.png" srcset="assets/img/logo.png 1x, assets/img/logo@2x.png 2x"
+           width="122" height="43" alt="OKSENS 欧尚电子">
+    </a>
 
-    {% for page in site.posts reversed %}
-      {% capture id %}{{ page.id | remove:'/' | downcase }}{% endcapture %}
-      <div id="{{id}}" class="section p-{{id}}">
-        {% if page.icon %}
-        <div class="subtlecircle sectiondivider imaged">
-          <img src="{{page.icon}}" alt="section icon" />
-          <h5 class="icon-title">{{ page.title }}</h5>
-        </div>
-        {% elsif page.fa-icon %}
-        <div class="subtlecircle sectiondivider faicon">
-          <span class="fa-stack">
-            <i class="fa fa-circle fa-stack-2x"></i>
-            <i class="fa fa-{{ page.fa-icon }} fa-stack-1x"></i>
-          </span>
-          <h5 class="icon-title">{{ page.title }}</h5>
-        </div>
-        {% endif %}
-        <div class="container {{ page.style }}">
-          {{ page.content }}
-        </div>
-      </div>
-    {% endfor %}
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#tech">技术</a>
+      <a href="#benefits">优势</a>
+      <a href="#products">产品</a>
+      <a href="#applications">应用</a>
+      <a href="#about">关于</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">联系</a>
+      <a class="nav-phone" href="tel:+8618182118099">181 8211 8099</a>
+    </nav>
 
-
-    <div id="footer" class="section text-white">
-      <div class="container">
-        {% capture foottext %} {% include footer.md %} {% endcapture %}
-        {{ foottext | markdownify }}
-      </div>
+    <div class="header-actions">
+      <a class="lang" href="/en/" hreflang="en" lang="en">EN</a>
+      <a class="btn btn--primary btn--sm" href="tel:+8618182118099">181 8211 8099</a>
+      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">
+        <span></span>
+      </button>
     </div>
   </div>
+</header>
 
-{% include analytics.html %}
+<main id="main">
+
+  <!-- ================= 首屏 ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">源于军工 · 服务工业</p>
+        <h1>不惧冲击振动的<br><em>高精度角度传感器</em></h1>
+        <p class="lead">
+          以 PCB 印刷线圈替代铜线绕组，非接触测量转子绝对角度。没有轴承，没有易碎码盘，
+          在振动、油污、冷凝与强磁场下依然稳定输出。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn--primary" href="#products">查看产品<span class="btn__arrow">→</span></a>
+          <a class="btn btn--ghost" href="doc/EMCODER系列编码器手册v1.4.pdf">下载产品手册</a>
+        </div>
+        <ul class="hero-tags">
+          <li>兼容英国 Zettlex</li>
+          <li>兼容以色列 Netzer</li>
+          <li>全国产化</li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <img src="assets/img/hero-encoder.webp" width="616" height="577" fetchpriority="high"
+             alt="EMCODER 电感式编码器，红色 PCB 定子，中空轴结构">
+        <div class="hero-badge">
+          <b>7 mm</b><span>最小厚度</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <dl class="metrics">
+        <div><dt>最小厚度</dt><dd>7<small>mm</small></dd></div>
+        <div><dt>分辨率</dt><dd>9–22<small>位</small></dd></div>
+        <div><dt>防护等级</dt><dd>IP67</dd></div>
+        <div><dt>功耗</dt><dd>20<small>mA @ 5V</small></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= 技术原理 ================= -->
+  <section class="section" id="tech">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">技术原理</p>
+        <h2>用 PCB 线圈，逼近理想的角度传感器</h2>
+        <p class="lead">
+          电感式编码器又称感应式编码器，基本原理与旋转变压器一致，但用 PCB 布线实现密集线圈绕组。
+          定子与转子均为扁平环形，大中空结构便于穿过轴、滑环、光纤与电缆。
+        </p>
+      </div>
+
+      <div class="split">
+        <div class="prose reveal">
+          <p>
+            定子内集成供电电路与角度信号处理电路。上电后，定子在转子之间建立一个低功率交流电磁场，
+            该电磁场随转子转动而变化，定子检测场的变化并直接输出转子相对定子的<strong>真绝对值角度</strong>。
+            与旋转变压器不同，EMCODER 采用 PCB 布线线圈而非绕线，因此结构紧凑、重量轻、惯量小、精度高，
+            且<strong>无需高精度安装</strong>。
+          </p>
+          <p>
+            这也解释了它在恶劣环境下的表现：没有光学编码器的玻璃码盘，没有磁编码器的磁体，
+            没有轴承与联轴器。冲击、振动、油污、粉尘、冷凝与强磁场，都不再是精度衰减的理由。
+          </p>
+        </div>
+
+        <div class="reveal">
+          <ul class="features" style="grid-template-columns:repeat(2,1fr)">
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.2"/></svg>
+              <h3>无铜线绕组</h3>
+              <p>PCB 印刷线圈，一致性更好</p>
+            </li>
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z"/><path d="M4.5 12h15"/><path d="M12 4v3M12 17v3"/></svg>
+              <h3>真绝对值</h3>
+              <p>断电重启无需找零位</p>
+            </li>
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2"/><path d="M12 3.5v3.2M12 17.3v3.2M3.5 12h3.2M17.3 12h3.2"/></svg>
+              <h3>公差宽容</h3>
+              <p>动、静件公差配合安装</p>
+            </li>
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2.5"/><path d="M3.5 10.5h17"/><path d="M9 14.5h3"/></svg>
+              <h3>接口可选</h3>
+              <p>SSI / RS422 串行输出</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:clamp(48px,6vw,80px)">
+        <div class="section-head reveal" style="margin-bottom:24px">
+          <h3 style="font-size:clamp(20px,2.2vw,26px);font-weight:700;letter-spacing:-.01em">位置传感器技术路线比较</h3>
+          <p class="lead" style="margin-top:8px">同一尺度下比较六种角度测量方案，条越长表示该项表现越好。</p>
+        </div>
+
+        <div class="table-scroll reveal">
+          <table class="cmp">
+            <thead>
+              <tr>
+                <th scope="col">技术路线</th>
+                <th scope="col">光电<br>（干涉）</th>
+                <th scope="col">光电<br>（透射）</th>
+                <th scope="col">旋转变压器</th>
+                <th scope="col" class="col-ind">电感式</th>
+                <th scope="col">磁式</th>
+                <th scope="col">电容式</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">分辨率</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">精度</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">重复性</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">体积</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">重量</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td></tr>
+              <tr><th scope="row">绝对值</th><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">温度适应性</th><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">湿度适应性</th><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td></tr>
+              <tr><th scope="row">抗震</th><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:50%"></i></div></td></tr>
+              <tr><th scope="row">抗污染</th><td><div class="bar"><i style="width:50%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+              <tr><th scope="row">抗磁干扰</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td></tr>
+              <tr><th scope="row">抗静电干扰</th><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td></tr>
+              <tr><th scope="row">安装方便性</th><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:25%"></i></div></td></tr>
+              <tr><th scope="row">经济性</th><td><div class="bar"><i style="width:25%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td><td class="col-ind"><div class="bar"><i style="width:75%"></i></div></td><td><div class="bar"><i style="width:100%"></i></div></td><td><div class="bar"><i style="width:75%"></i></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-hint">← 左右滑动查看完整对比 →</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 性能优势 ================= -->
+  <section class="section section--soft" id="benefits">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">性能优势</p>
+        <h2>为恶劣工况设计，而不是为实验室</h2>
+      </div>
+
+      <ul class="features reveal">
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="9" rx="9" ry="3.6"/><ellipse cx="12" cy="14.6" rx="9" ry="3.6"/><path d="M12 9v5.6"/></svg>
+          <h3>超薄超轻</h3>
+          <p>最小厚度 7 mm，几乎不占用轴向空间</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.6"/></svg>
+          <h3>大中空轴</h3>
+          <p>轴上、轴端任意安装，便于穿过线缆与光纤</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.2"/><path d="M12 4v3.4M12 16.6V20M4 12h3.4M16.6 12H20"/></svg>
+          <h3>高精度</h3>
+          <p>动、静件公差配合安装，误差在直径方向相互抵消</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3.2v5.3c0 4.4-3.1 7.9-7.5 9.5-4.4-1.6-7.5-5.1-7.5-9.5V6.2z"/><path d="M8.8 12.1l2.2 2.2 4.3-4.3"/></svg>
+          <h3>全国产化</h3>
+          <p>关键技术与器件自主可控，拒绝卡脖子</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v7a6 6 0 0 0 12 0V4"/><path d="M6 8.2h4M14 8.2h4"/><path d="M3.5 20.5L20.5 3.5"/></svg>
+          <h3>抗磁干扰</h3>
+          <p>无磁部件，完全不受强磁场影响</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.4s6.2 6.4 6.2 10.4a6.2 6.2 0 0 1-12.4 0C5.8 9.8 12 3.4 12 3.4z"/></svg>
+          <h3>环境适应性极优</h3>
+          <p>不怕冷凝与潮湿，可短时浸入 1 米水深</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12h3.2l1.8-5.5 3 11 2.6-7.5 1.6 4h6.8"/></svg>
+          <h3>耐冲击振动</h3>
+          <p>无易碎部件，冲击振动下性能不衰减</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="7.5" r="1.9"/><circle cx="16.5" cy="6.8" r="1.4"/><circle cx="12" cy="13" r="2.4"/><circle cx="17.5" cy="16.5" r="1.8"/><circle cx="6.5" cy="17" r="1.3"/></svg>
+          <h3>耐污染</h3>
+          <p>不怕油污、粉尘、泥砂，满足 IP67 防护</p>
+        </li>
+        <li class="feature">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 2.8L5 13.4h5.2l-1 7.8 8.4-10.9h-5.2z"/></svg>
+          <h3>低功耗</h3>
+          <p>20 mA @ 5V，适合电池与低热预算场合</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= 产品 ================= -->
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">产品</p>
+        <h2>三条产品线，覆盖 37 – 300 mm 外径</h2>
+        <p class="lead">有无壳版、铝合金加固版与一体化结构版可选，分辨率 9 至 22 位，支持按安装尺寸与接口定制。</p>
+      </div>
+
+      <div class="lines reveal">
+        <article class="line">
+          <span class="line__no">01</span>
+          <h3>加固系列</h3>
+          <p class="line__tag">兼容英国 Zettlex</p>
+          <p class="desc">
+            铝合金外壳在内部电子元件周围形成法拉第笼效应，进入的远场辐射自相抵消或滤除。
+            适用于武器站、光电吊舱等强振动、强干扰场景。
+          </p>
+          <a class="line__link" href="#contact">获取规格书 →</a>
+        </article>
+
+        <article class="line">
+          <span class="line__no">02</span>
+          <h3>无壳系列</h3>
+          <p class="line__tag">兼容以色列 Netzer</p>
+          <p class="desc">
+            超薄无壳设计，最小厚度 7 mm，无轴承、无联轴器。便于直接集成进机器人关节、转台与伺服电机，
+            不需要精密机械安装。
+          </p>
+          <a class="line__link" href="#contact">获取规格书 →</a>
+        </article>
+
+        <article class="line">
+          <span class="line__no">03</span>
+          <h3>定制产品</h3>
+          <p class="line__tag">按你的安装空间设计</p>
+          <p class="desc">
+            按安装几何、精度、转速与输出接口定制。从需求规格起草到批量生产，按反复验证的流程推进，
+            第一步的需求文档我们可以协助完成。
+          </p>
+          <a class="line__link" href="#contact">讨论定制需求 →</a>
+        </article>
+      </div>
+
+      <figure class="family reveal">
+        <img src="assets/img/product-oem.webp" width="1400" height="1050" loading="lazy" decoding="async"
+             alt="EMCODER 编码器全系列实物，下方放置钢尺作为尺寸参照">
+        <figcaption>
+          <span>EMCODER 全系列 · 外径 37 / 58 / 75 / 90 / 100 / 125 / 150 / 175 / 200 / 225 / 250 / 300 mm</span>
+          <span>分辨率 9–22 位</span>
+          <span>供电 5 / 12 VDC</span>
+          <span>接口 SSI · RS422</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 应用 ================= -->
+  <section class="section section--soft" id="applications">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">应用</p>
+        <h2>从关节臂到武器站</h2>
+        <p class="lead">在需要绝对角度、又不能接受复杂机械安装的场合，电感式编码器通常是最省事的答案。</p>
+      </div>
+
+      <div class="apps reveal">
+        <article class="app">
+          <h3>协作机器人</h3>
+          <p>关节内直接集成</p>
+          <img src="assets/img/app-robot.webp" width="760" height="609" loading="lazy" decoding="async" alt="协作机器人">
+        </article>
+        <article class="app">
+          <h3>光电吊舱</h3>
+          <p>稳定平台方位与俯仰</p>
+          <img src="assets/img/app-eopod.webp" width="491" height="900" loading="lazy" decoding="async" alt="光电吊舱">
+        </article>
+        <article class="app">
+          <h3>遥控武器站</h3>
+          <p>强振动下的角度反馈</p>
+          <img src="assets/img/app-weapon.webp" width="1200" height="478" loading="lazy" decoding="async" alt="遥控武器站">
+        </article>
+        <article class="app">
+          <h3>关节臂三坐标</h3>
+          <p>多关节绝对定位</p>
+          <img src="assets/img/app-arm.webp" width="502" height="820" loading="lazy" decoding="async" alt="关节臂三坐标测量机">
+        </article>
+      </div>
+
+      <p class="lead reveal" style="margin-top:32px;max-width:760px">
+        同样适用于机床转台、伺服电机、无人机舵机与雷达天线座等场景。已有设计无法直接匹配时，我们通常能改动现有方案，或为你重新开发。
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= 关于 ================= -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <p class="eyebrow">关于欧尚</p>
+          <h2>源于军工，服务工业</h2>
+          <div class="prose" style="margin-top:20px">
+            <p>
+              OKSENS 来自 OK SENSE——做让用户说“OK”的传感器。公司成立于 2011 年，
+              创始团队是来自国防科技大学的教授与博士，在传感器与运动控制领域有近 20 年经验。
+            </p>
+            <p>
+              为解决军工与工业领域对耐冲击振动、高精度位置传感器的迫切需求，团队经过多年研发，
+              研制成功电感式编码器并推向市场。关键技术全部自研，坚持自主可控。
+            </p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat"><b>2011</b><span>公司成立年份</span></div>
+            <div class="stat"><b>2 项</b><span>军队科技进步一等奖</span></div>
+            <div class="stat"><b>20 年</b><span>传感器与运动控制经验</span></div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="quote">
+            <p>成就客户、自主创新、诚信服务。<br>领先一步，开创新品类，引领业态发展。</p>
+            <cite>欧尚电子 · 企业文化</cite>
+          </div>
+          <p class="lead" style="margin-top:24px">
+            此外还获得军队科技进步二等奖 2 项、三等奖多项。技术团队常驻长沙，可直接对接选型与定制。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 下载 ================= -->
+  <section class="section section--soft" id="downloads">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">资料下载</p>
+        <h2>规格书与图纸</h2>
+      </div>
+
+      <div class="downloads reveal">
+        <a class="download" href="doc/EMCODER系列编码器手册v1.4.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6M9.6 14.6L12 17l2.4-2.4"/></svg>
+          <span><b>EMCODER 系列编码器手册</b><span>v1.4 · PDF</span></span>
+        </a>
+
+        <a class="download" href="doc/OKSENS_FAQ.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.4 9.2a2.7 2.7 0 1 1 3.6 2.5c-.7.3-1 .9-1 1.6v.5"/><path d="M12 17.2h.01"/></svg>
+          <span><b>常见问题解答</b><span>FAQ · PDF</span></span>
+        </a>
+
+        <a class="download" href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5l8.5 5.6 8.5-5.6"/><rect x="3.5" y="5" width="17" height="14" rx="2.5"/></svg>
+          <span><b>CAD 模型</b><span>STEP / DWG · 联系我们索取</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">常见问题</p>
+        <h2>选型前最常被问到的 14 个问题</h2>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary><span class="q">01</span>什么是电感式编码器<span class="ico"></span></summary>
+          <div class="a"><p>电感式编码器又称感应式编码器，采用电磁感应非接触测量技术，基本原理与旋转变压器类似，但没有铜线线圈，而是以 PCB 技术实现密集的线圈绕组。因此厚度小、重量轻、功耗低、精度高，可在恶劣条件下实现高度准确、高度可靠的测量，广泛用于医疗、国防、航空航天与工业机器人。</p>
+          <p>它不需要联轴器，无需精密机械安装，也无需轴承；通常不受外来异物影响，可满足 IP67 防护等级。有无壳版、铝合金外壳版和一体化结构版可选。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">02</span>工作原理是什么<span class="ico"></span></summary>
+          <div class="a"><p>编码器由定子和转子组成，二者均为扁平环形，大中空结构很容易实现通过轴、滑环、光纤和电缆。定子内含供电电路与角度信号处理电路，上电后在定子与转子之间形成低功率交流电磁场；该磁场随转子转动而变化，定子检测到变化后输出旋转角度。</p>
+          <p>与旋转变压器不同，EMCODER 采用 PCB 布线线圈而非绕线，使结构紧凑、重量轻、惯量小、精度高，且无需高精度安装。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">03</span>相比其他方案有什么优势<span class="ico"></span></summary>
+          <div class="a">
+            <ul>
+              <li>高准确度，高性价比</li>
+              <li>各种环境下测量稳定性高</li>
+              <li>测量性能基本不受安装公差影响</li>
+              <li>对外来异物不敏感</li>
+              <li>结构紧凑、重量轻</li>
+              <li>无需轴承、衬套和密封</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary><span class="q">04</span>有哪些规格和选项<span class="ico"></span></summary>
+          <div class="a">
+            <p><strong>尺寸（外径）：</strong>37、58、75、90、100、125、150、175、200、225、250、300 mm，支持定制。</p>
+            <p><strong>分辨率：</strong>9 至 22 位。</p>
+            <p><strong>供电电压：</strong>5 VDC、12 VDC。</p>
+            <p><strong>输出信号接口：</strong>SSI、RS422 串行通信。</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span class="q">05</span>是不是真正的绝对值<span class="ico"></span></summary>
+          <div class="a"><p>是的。输出值在电源中断前后一致，启动时无需运转找零位。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">06</span>转子或定子受潮、变脏会怎样<span class="ico"></span></summary>
+          <div class="a"><p>测量性能不受湿度、冷凝、污垢、灰尘、油、泥或砂子的影响。所有电感式编码器都能承受短时间浸入 1 米深的盐水或淡水中。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">07</span>会不会受磁体影响<span class="ico"></span></summary>
+          <div class="a"><p>不受影响。磁体产生的是直流电场，而电感式编码器的基本运行原理是以特定频率探测交流电磁场，因此完全不受磁体影响。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">08</span>转子同心度变化会影响测量性能吗<span class="ico"></span></summary>
+          <div class="a"><p>只要同心度不超出规定限值，分辨率、重复性和准确性（线性度）仍如说明所述。电感式编码器的位置计算用到转子与定子的整个面，误差在直径方向被对置的因素抵消。这与光学或电容式装置不同——它们的性能取决于严格控制的同心度。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">09</span>能在恶劣电磁环境中使用吗<span class="ico"></span></summary>
+          <div class="a"><p>可以。许多电感式编码器被用于发动机、变压器等强电磁噪音源附近。铝外壳在内部电子元件周围形成法拉第笼效应，设计上使进入的远场辐射自相抵消或滤除，适用于辐射敏感性要求严格的汽车或国防应用。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">10</span>能穿透金属层工作吗<span class="ico"></span></summary>
+          <div class="a"><p>理论上可以在转子/动子与定子之间插入金属屏蔽层。激励信号的透入深度限定了屏蔽层厚度：频率越低，允许的金属越厚。金属厚度最大值取决于材质，建议优先使用无磁性不锈钢，铝、钢、铜或黄铜次之。实际应用中金属厚度需小于 1.6 mm。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">11</span>精度指标怎么看<span class="ico"></span></summary>
+          <div class="a">
+            <p>对编码器而言，线性度、分辨率和重复精度这三个参数最要紧。准确度主要取决于几何结构，尤其是转子/动子在测量轴之外其他轴上的位置变化。</p>
+            <ul>
+              <li>线性度通常远小于满量程的 1%，可能小于 0.0001%</li>
+              <li>分辨率通常小于 24 位，最常见的是 10、12、14、16 或 18 位</li>
+              <li>重复精度通常是分辨率的 ±1 LSB</li>
+            </ul>
+          </div>
+        </details>
+
+        <details>
+          <summary><span class="q">12</span>会产生辐射吗<span class="ico"></span></summary>
+          <div class="a"><p>会产生电磁辐射，但很小。电磁场按立方反比迅速衰减，远场辐射微乎其微，适合辐射敏感度要求严格的汽车或国防应用。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">13</span>功耗多大<span class="ico"></span></summary>
+          <div class="a"><p>典型电源要求为 5 V / 10 mA，产品手册标称功耗 20 mA @ 5 V。</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">14</span>怎么定制<span class="ico"></span></summary>
+          <div class="a"><p>我们支持按客户需求定制。先沟通技术要求——编码器的几何结构、准确度、速度和信号输出接口最关键；起草需求规格说明作为开发第一步（我们可以协助完成），随后按反复验证的流程推进，直到全面生产。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 联系 ================= -->
+  <section class="section section--soft" id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">联系我们</p>
+        <h2>聊聊你的安装空间</h2>
+        <p class="lead" style="max-width:44ch">
+          告诉我们外径、厚度限制、分辨率与接口要求，我们会在一个工作日内回复选型建议或定制方案。
+        </p>
+        <a class="contact-phone" href="tel:+8618182118099">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.4 5.4l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.2 5.7a2 2 0 0 1 2-2.2z"/></svg>
+          181 8211 8099
+        </a>
+        <p class="lead" style="margin-top:8px;font-size:14px">周一至周六 9:00 – 18:00 · 微信同号</p>
+      </div>
+
+      <div class="qr-card reveal">
+        <img src="assets/img/wechat.png" width="430" height="430" loading="lazy" decoding="async" alt="OKSENS 微信二维码">
+        <span>扫码添加微信</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2011–2026 长沙市欧尚电子科技有限公司 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备19000480号</a></p>
+    <div class="footer-links">
+      <a href="#top">回到顶部</a>
+      <a href="/en/" hreflang="en" lang="en">English</a>
+      <a href="tel:+8618182118099">181 8211 8099</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
 </body>
-<script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
-<script src="site.js"></script>
 </html>
