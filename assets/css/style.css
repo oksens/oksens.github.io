@@ -203,7 +203,6 @@ h2 {
   transition: color 0.16s, background-color 0.16s;
 }
 .nav a:hover { color: var(--text); background: rgba(255, 255, 255, 0.05); }
-.nav .nav-phone { display: none; }
 
 .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 
@@ -796,13 +795,6 @@ h2 {
   .nav.is-open { opacity: 1; visibility: visible; transform: none; }
   .nav a { padding: 14px 8px; font-size: 16px; border-bottom: 1px solid var(--line-soft); border-radius: 0; }
   .nav a:last-child { border-bottom: 0; }
-  .nav .nav-phone {
-    display: flex;
-    justify-content: space-between;
-    color: var(--brand);
-    font-weight: 600;
-  }
-  .nav .nav-phone::after { content: "拨打"; font-size: 13px; font-weight: 400; color: var(--text-mute); }
 
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .stats-row { grid-template-columns: 1fr; gap: 20px; }
