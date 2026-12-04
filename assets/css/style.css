@@ -197,7 +197,7 @@ h2 {
   font-weight: 600;
   letter-spacing: 0.06em;
   line-height: 1;
-  color: var(--text-dim);
+  color: var(--text);          /* 与字标里 SENS 同一个白 */
   white-space: nowrap;
 }
 
