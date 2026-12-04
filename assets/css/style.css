@@ -189,6 +189,17 @@ h2 {
 .brand { display: flex; align-items: center; flex-shrink: 0; }
 .brand img { height: 30px; width: auto; }
 
+.brand__cn {
+  margin-left: 14px;
+  padding-left: 14px;
+  border-left: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -800,6 +811,12 @@ h2 {
   .stats-row { grid-template-columns: 1fr; gap: 20px; }
   .table-hint { display: block; }
   .brand img { height: 26px; }
+  .brand__cn {
+    margin-left: 10px;
+    padding-left: 10px;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+  }
 }
 
 @media (max-width: 640px) {
@@ -807,6 +824,12 @@ h2 {
   .features { grid-template-columns: 1fr; }
   .apps { grid-template-columns: 1fr; }
   .metrics > div { padding: 22px 18px; }
+  .brand__cn {
+    margin-left: 8px;
+    padding-left: 8px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+  }
   .hero { padding-top: calc(var(--header-h) + 32px); }
   .hero-cta .btn { flex: 1; }
   .hero-badge { left: 8px; bottom: 12px; padding: 10px 14px; }
@@ -814,6 +837,11 @@ h2 {
   .faq .a { padding-left: 4px; }
   .faq summary { font-size: 15px; gap: 12px; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 360px) {
+  /* 极窄屏放不下，优先保证 logo 与菜单 */
+  .brand__cn { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
