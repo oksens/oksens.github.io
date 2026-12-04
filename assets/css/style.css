@@ -193,9 +193,10 @@ h2 {
   margin-left: 14px;
   padding-left: 14px;
   border-left: 1px solid var(--line);
-  font-size: 15px;
+  font-size: 32px;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.06em;
+  line-height: 1;
   color: var(--text-dim);
   white-space: nowrap;
 }
@@ -214,6 +215,7 @@ h2 {
   transition: color 0.16s, background-color 0.16s;
 }
 .nav a:hover { color: var(--text); background: rgba(255, 255, 255, 0.05); }
+.nav .nav-lang { display: none; }
 
 .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 
@@ -787,6 +789,7 @@ h2 {
 @media (max-width: 860px) {
   :root { --header-h: 64px; }
   .burger { display: flex; }
+  .header-actions .lang { display: none; }
 
   .nav {
     position: fixed;
@@ -807,6 +810,18 @@ h2 {
   .nav.is-open { opacity: 1; visibility: visible; transform: none; }
   .nav a { padding: 14px 8px; font-size: 16px; border-bottom: 1px solid var(--line-soft); border-radius: 0; }
   .nav a:last-child { border-bottom: 0; }
+  .nav .nav-lang {
+    display: flex;
+    justify-content: space-between;
+    color: var(--brand);
+    font-weight: 600;
+  }
+  .nav .nav-lang::after {
+    content: "切换";
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-mute);
+  }
 
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .stats-row { grid-template-columns: 1fr; gap: 20px; }
@@ -815,8 +830,8 @@ h2 {
   .brand__cn {
     margin-left: 10px;
     padding-left: 10px;
-    font-size: 13px;
-    letter-spacing: 0.1em;
+    font-size: 28px;
+    letter-spacing: 0.04em;
   }
 }
 
@@ -828,8 +843,8 @@ h2 {
   .brand__cn {
     margin-left: 8px;
     padding-left: 8px;
-    font-size: 12px;
-    letter-spacing: 0.06em;
+    font-size: 24px;
+    letter-spacing: 0.02em;
   }
   .hero { padding-top: calc(var(--header-h) + 32px); }
   .hero-cta .btn { flex: 1; }
@@ -840,7 +855,7 @@ h2 {
   .footer-inner { flex-direction: column; align-items: flex-start; }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 340px) {
   /* 极窄屏放不下，优先保证 logo 与菜单 */
   .brand__cn { display: none; }
 }
