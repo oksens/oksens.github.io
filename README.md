@@ -14,7 +14,8 @@ assets/js/main.js         吸顶、手机菜单、滚动渐显
 assets/img/               站点实际使用的图片（WebP / PNG）
 doc/                      产品手册与 FAQ 的 PDF
 img/                      原始图片素材，给 tools/build_images.py 用，站点不直接引用
-tools/build_images.py     图片处理脚本
+tools/build_images.py     产品图片处理脚本（WebP）
+tools/make_logo.py        品牌资产：logo、favicon、分享图
 ```
 
 ## 改文案

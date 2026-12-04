@@ -187,7 +187,7 @@ h2 {
 }
 
 .brand { display: flex; align-items: center; flex-shrink: 0; }
-.brand img { width: 122px; }
+.brand img { height: 30px; width: auto; }
 
 .nav {
   display: flex;
@@ -799,7 +799,7 @@ h2 {
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .stats-row { grid-template-columns: 1fr; gap: 20px; }
   .table-hint { display: block; }
-  .brand img { width: 104px; }
+  .brand img { height: 26px; }
 }
 
 @media (max-width: 640px) {
